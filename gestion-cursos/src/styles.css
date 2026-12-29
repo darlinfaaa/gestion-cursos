@@ -1,0 +1,6 @@
+body { /* Damos estilo a toda la página. */
+  margin: 0; /* Quitamos el margen del navegador. */
+  font-family: 'Segoe UI Variable Display', 'Segoe UI', system-ui, sans-serif; /* Letra del sistema. */
+  background: #1b1035; /* Fondo morado oscuro. */
+  color: #ffffff; /* Texto blanco. */
+}

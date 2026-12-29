@@ -1,0 +1,21 @@
+<article [class.lleno]="curso.cupos === 0" [attr.data-color]="curso.id % 6"> <!-- El id elige el color. -->
+  <span class="icono" aria-hidden="true">{{ curso.icono }}</span> <!-- Mostramos el ícono. -->
+  <h2>{{ curso.nombre }}</h2> <!-- Mostramos el nombre del curso. -->
+  <p class="docente">{{ curso.docente }}</p> <!-- Mostramos el docente. -->
+
+  <!-- Si no hay cupos mostramos el aviso, caso contrario la cantidad. -->
+  <div class="cupos" aria-live="polite">
+    @if (curso.cupos === 0) {
+      <strong>Sin cupos</strong>
+    } @else {
+      <strong class="numero">{{ curso.cupos }}</strong>
+      <span>{{ curso.cupos === 1 ? 'cupo libre' : 'cupos libres' }}</span>
+    }
+  </div>
+
+  <!-- Al dar clic restamos un cupo y el botón se desactiva al llegar a 0. -->
+  <button (click)="inscribirse()" [disabled]="curso.cupos === 0">Inscribirse</button>
+
+  <!-- Al dar clic avisamos al padre que elimine este curso. -->
+  <button class="eliminar" (click)="eliminarCurso()">Eliminar</button>
+</article>

@@ -1,0 +1,22 @@
+<!-- Al enviar el formulario llamamos a guardar. -->
+<form (ngSubmit)="guardar()">
+  <label>Nombre <!-- Campo del nombre. -->
+    <input name="nombre" [(ngModel)]="nombre" />
+  </label>
+
+  <label>Docente <!-- Campo del docente. -->
+    <input name="docente" [(ngModel)]="docente" />
+  </label>
+
+  <label>Cupos <!-- Campo de los cupos. -->
+    <input name="cupos" type="number" min="1" step="1" [(ngModel)]="cupos" />
+  </label>
+
+  <!-- El botón se desactiva si falta un dato o los cupos son menores que 1. -->
+  <button type="submit" [disabled]="!esValido()">Guardar</button>
+</form>
+
+<!-- Mostramos la indicación mientras los datos no sean válidos. -->
+@if (!esValido()) {
+  <p>Completa los tres campos. Los cupos deben ser un número entero desde 1.</p>
+}

@@ -1,0 +1,41 @@
+main { /* Centramos el contenido. */
+  max-width: 1040px; /* Limitamos el ancho. */
+  margin: 0 auto; /* Centramos en la pantalla. */
+  padding: 56px 24px; /* Dejamos aire. */
+}
+
+h1 { /* Título gigante. */
+  font-size: clamp(48px, 11vw, 112px); /* Se ajusta a la pantalla. */
+  font-weight: 800; /* Muy grueso. */
+  letter-spacing: -0.05em; /* Letras juntas. */
+  line-height: 0.95; /* Líneas apretadas. */
+  color: #ffd60a; /* Amarillo. */
+  margin: 0 0 16px; /* Espacio debajo. */
+}
+
+header p { /* Texto bajo el título. */
+  font-size: 20px; /* Tamaño del texto. */
+  color: #d6ccf5; /* Lila claro. */
+  margin: 0 0 40px; /* Separación. */
+}
+
+.total { /* Total de cursos. */
+  font-size: 24px; /* Grande. */
+  font-weight: 800; /* Muy grueso. */
+  margin: 0 0 16px; /* Separación. */
+}
+
+.lista { /* Organizamos las tarjetas. */
+  display: grid; /* Usamos una cuadrícula. */
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); /* Columnas que se ajustan. */
+  gap: 16px; /* Espacio entre tarjetas. */
+}
+
+.vacio { /* Mensaje de lista vacía. */
+  grid-column: 1 / -1; /* Ocupa todo el ancho. */
+  border: 2px dashed #6d5bb0; /* Borde punteado. */
+  border-radius: 24px; /* Esquinas redondeadas. */
+  text-align: center; /* Centrado. */
+  padding: 56px 24px; /* Espacio interior. */
+  margin: 0; /* Sin margen. */
+}

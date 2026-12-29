@@ -1,0 +1,51 @@
+:host { /* La etiqueta del componente. */
+  display: block; /* Ocupa todo el ancho. */
+  margin-bottom: 40px; /* Separamos de la lista. */
+}
+
+form { /* Organizamos el formulario. */
+  display: flex; /* En una fila. */
+  flex-wrap: wrap; /* Baja de línea en pantallas pequeñas. */
+  align-items: flex-end; /* Alineamos por abajo. */
+  gap: 12px; /* Espacio entre campos. */
+}
+
+label { /* Cada campo. */
+  display: flex; /* Usamos flexbox. */
+  flex: 1 1 180px; /* Se reparten el ancho. */
+  flex-direction: column; /* Texto arriba del cuadro. */
+  gap: 6px; /* Espacio pequeño. */
+  font-size: 14px; /* Tamaño del texto. */
+}
+
+input, button { /* Cuadros y botón. */
+  font: inherit; /* Misma letra de la página. */
+  font-size: 16px; /* Tamaño del texto. */
+  padding: 11px 12px; /* Espacio interior. */
+  border: 0; /* Sin borde. */
+  border-radius: 12px; /* Esquinas redondeadas. */
+}
+
+input { /* Ajustamos los cuadros. */
+  min-width: 0; /* Evita que se salgan. */
+}
+
+button { /* Botón Guardar. */
+  background: #ffd60a; /* Amarillo. */
+  font-weight: 800; /* Muy grueso. */
+  color: #1b1035; /* Texto oscuro. */
+  cursor: pointer; /* Cursor de mano. */
+}
+
+button:disabled { /* Botón desactivado. */
+  background: #3b2d66; /* Morado apagado. */
+  /* Se ve apagado. */
+  color: #b8addb; /* Texto lila. */
+  cursor: not-allowed; /* Cursor de no permitido. */
+}
+
+p { /* Indicación. */
+  color: #d6ccf5; /* Lila claro. */
+  font-size: 14px; /* Letra pequeña. */
+  margin: 10px 0 0; /* Separación. */
+}

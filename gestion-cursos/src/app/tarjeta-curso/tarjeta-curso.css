@@ -1,0 +1,90 @@
+:host { /* La etiqueta del componente. */
+  display: grid; /* La tarjeta llena el espacio. */
+}
+
+article { /* Organizamos la tarjeta. */
+  display: flex; /* Usamos flexbox. */
+  flex-direction: column; /* De arriba hacia abajo. */
+  padding: 28px; /* Espacio interior. */
+  border-radius: 24px; /* Esquinas redondeadas. */
+}
+
+article[data-color='0'] { background: #be123c; } /* Rojo frambuesa. */
+article[data-color='1'] { background: #4338ca; } /* Índigo. */
+article[data-color='2'] { background: #0f766e; } /* Verde azulado. */
+article[data-color='3'] { background: #a21caf; } /* Magenta. */
+article[data-color='4'] { background: #c2410c; } /* Naranja. */
+article[data-color='5'] { background: #1d4ed8; } /* Azul. */
+article.lleno[data-color] { background: #4b4763; } /* Curso lleno en gris. */
+
+.icono { /* Ícono. */
+  font-size: 40px; /* Grande. */
+  margin-bottom: 16px; /* Espacio debajo. */
+}
+
+h2 { /* Nombre del curso. */
+  font-size: 26px; /* Grande. */
+  line-height: 1.1; /* Líneas juntas. */
+  margin: 0 0 6px; /* Espacio debajo. */
+  overflow-wrap: anywhere; /* Corta palabras muy largas. */
+}
+
+.docente { /* Docente. */
+  margin: 0; /* Sin margen. */
+}
+
+.cupos { /* Zona de cupos. */
+  display: flex; /* En una fila. */
+  align-items: baseline; /* Alineados por abajo. */
+  gap: 10px; /* Espacio. */
+  min-height: 104px; /* Altura fija. */
+  margin: 16px 0; /* Separación. */
+}
+
+.numero { /* Número gigante. */
+  font-size: 88px; /* Muy grande. */
+  font-weight: 800; /* Muy grueso. */
+  line-height: 1.1; /* Altura de línea. */
+}
+
+.lleno strong { /* Aviso Sin cupos. */
+  font-size: 36px; /* Grande. */
+  color: #ffd60a; /* Amarillo. */
+}
+
+button { /* Botones. */
+  font: inherit; /* Misma letra. */
+  font-weight: 700; /* Gruesa. */
+  padding: 13px; /* Espacio interior. */
+  border: 0; /* Sin borde. */
+  border-radius: 999px; /* Forma de píldora. */
+  background: #ffffff; /* Fondo blanco. */
+  color: #1b1035; /* Texto oscuro. */
+  cursor: pointer; /* Cursor de mano. */
+}
+
+button:hover:not(:disabled) { /* Al pasar el mouse. */
+  background: #ffd60a; /* Amarillo. */
+}
+
+button:focus-visible { /* Con teclado. */
+  outline: 3px solid #ffd60a; /* Marca amarilla. */
+  outline-offset: 3px; /* Separación. */
+}
+
+button:disabled { /* Desactivado. */
+  background: #6b6784; /* Gris. */
+  color: #e4e2ee; /* Texto claro. */
+  cursor: not-allowed; /* No permitido. */
+}
+
+button.eliminar { /* Botón Eliminar. */
+  background: transparent; /* Sin relleno. */
+  color: #ffffff; /* Texto blanco. */
+  margin-top: 8px; /* Separación. */
+  text-decoration: underline; /* Subrayado. */
+}
+
+button.eliminar:hover:not(:disabled) { /* Al pasar el mouse. */
+  background: #00000040; /* Sombra suave. */
+}
